@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.27",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.27/web-1.10.27.zip",
-    "checksum": "a10b0841c60c7c63bd252636c4f8d962e611f0ae86665714ad9296e6bbb71c4b",
-    "notes": "Ricerca: diario dei passaggi e del secondo piano, per capire dove rallenta sul telefono"
+    "version": "1.10.28",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.28/web-1.10.28.zip",
+    "checksum": "410646e1a38087faf533d601fdbddf94d47bf8c7d1e59a059201756af2fa70c8",
+    "notes": "Valutazione per qualsiasi settore (non solo contabilità), messaggi della ricerca aggiornati, Impostazioni più semplici"
   },
   "android": {
     "build": 8,
@@ -19,7 +19,7 @@
     "notes": "Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.27\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.27/web-1.10.27.zip\",\"checksum\":\"a10b0841c60c7c63bd252636c4f8d962e611f0ae86665714ad9296e6bbb71c4b\",\"notes\":\"Ricerca: diario dei passaggi e del secondo piano, per capire dove rallenta sul telefono\"},\"android\":{\"build\":8,\"version\":\"1.4.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"6ff3ad29efee6a7b9e4fb88ac4cbbbcc0e1c30a41b5e6c8cf08e0b1a595b4ee2\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"},\"windows\":{\"version\":\"1.5.1\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.1.exe\",\"checksum\":\"9b277b05e146d8b97f42dc878971b996828f739846988c1eddd52a84b989d023\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"}}",
-    "signature": "wmP7D1ag+goqmfZ6oC4do6J+Mwr5iVG/5kynMqW8Pvw1WriWgWhrQa+8lKELzApmMfG6bNl0yLU8TEf493qYDw=="
+    "payload": "{\"web\":{\"version\":\"1.10.28\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.28/web-1.10.28.zip\",\"checksum\":\"410646e1a38087faf533d601fdbddf94d47bf8c7d1e59a059201756af2fa70c8\",\"notes\":\"Valutazione per qualsiasi settore (non solo contabilità), messaggi della ricerca aggiornati, Impostazioni più semplici\"},\"android\":{\"build\":8,\"version\":\"1.4.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"6ff3ad29efee6a7b9e4fb88ac4cbbbcc0e1c30a41b5e6c8cf08e0b1a595b4ee2\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"},\"windows\":{\"version\":\"1.5.1\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.1.exe\",\"checksum\":\"9b277b05e146d8b97f42dc878971b996828f739846988c1eddd52a84b989d023\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"}}",
+    "signature": "H+cBQZiagTqhrjMBMmyWstwmADbpCK6dwXbfYNh+7jFq7qnSs5gnVQKvI170czShsUHbfrH8G9WA7+p/zpfbAA=="
   }
 }
