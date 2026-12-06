@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.28",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.28/web-1.10.28.zip",
-    "checksum": "410646e1a38087faf533d601fdbddf94d47bf8c7d1e59a059201756af2fa70c8",
-    "notes": "Valutazione per qualsiasi settore (non solo contabilità), messaggi della ricerca aggiornati, Impostazioni più semplici"
+    "version": "1.10.29",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.29/web-1.10.29.zip",
+    "checksum": "84eb881cee890521ba338a79d3e61d446147ba400b62d7d941ef518eff368cc4",
+    "notes": "Archivio: le offerte mai aperte dopo 14 giorni escono dagli elenchi (Offerte → Archivio, giorni modificabili in Impostazioni)"
   },
   "android": {
     "build": 8,
@@ -19,7 +19,7 @@
     "notes": "Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.28\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.28/web-1.10.28.zip\",\"checksum\":\"410646e1a38087faf533d601fdbddf94d47bf8c7d1e59a059201756af2fa70c8\",\"notes\":\"Valutazione per qualsiasi settore (non solo contabilità), messaggi della ricerca aggiornati, Impostazioni più semplici\"},\"android\":{\"build\":8,\"version\":\"1.4.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"6ff3ad29efee6a7b9e4fb88ac4cbbbcc0e1c30a41b5e6c8cf08e0b1a595b4ee2\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"},\"windows\":{\"version\":\"1.5.1\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.1.exe\",\"checksum\":\"9b277b05e146d8b97f42dc878971b996828f739846988c1eddd52a84b989d023\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"}}",
-    "signature": "H+cBQZiagTqhrjMBMmyWstwmADbpCK6dwXbfYNh+7jFq7qnSs5gnVQKvI170czShsUHbfrH8G9WA7+p/zpfbAA=="
+    "payload": "{\"web\":{\"version\":\"1.10.29\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.29/web-1.10.29.zip\",\"checksum\":\"84eb881cee890521ba338a79d3e61d446147ba400b62d7d941ef518eff368cc4\",\"notes\":\"Archivio: le offerte mai aperte dopo 14 giorni escono dagli elenchi (Offerte → Archivio, giorni modificabili in Impostazioni)\"},\"android\":{\"build\":8,\"version\":\"1.4.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"6ff3ad29efee6a7b9e4fb88ac4cbbbcc0e1c30a41b5e6c8cf08e0b1a595b4ee2\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"},\"windows\":{\"version\":\"1.5.1\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.1.exe\",\"checksum\":\"9b277b05e146d8b97f42dc878971b996828f739846988c1eddd52a84b989d023\",\"notes\":\"Ricerca in background: la pagina dell'app resta attiva anche fuori dall'app o a schermo spento\"}}",
+    "signature": "qHykbbhqDOAI9+tmr07k45D9oWjKScpLehp2EXnZlcn3wXUNsiXn/SugizicYhWr7KjGFnKIR6MdxsJAHquJBw=="
   }
 }
