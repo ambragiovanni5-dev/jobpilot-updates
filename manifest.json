@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.32",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.32/web-1.10.32.zip",
-    "checksum": "ca32251c3d3efc4ab2a031d2b7023631d62a8e815224cd1d6b1e319e63eaecd9",
-    "notes": "Paesi baltici: ricerca nelle città giuste (prima finiva in Polonia), lingue locali e russo considerati"
+    "version": "1.10.33",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.33/web-1.10.33.zip",
+    "checksum": "9e3bbe42edcc5c495229d9566e3e3a67998c6f2b4892d2462e12b4c72712276b",
+    "notes": "Lettura CV: anni di esperienza contati su tutte le date del CV"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.32\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.32/web-1.10.32.zip\",\"checksum\":\"ca32251c3d3efc4ab2a031d2b7023631d62a8e815224cd1d6b1e319e63eaecd9\",\"notes\":\"Paesi baltici: ricerca nelle città giuste (prima finiva in Polonia), lingue locali e russo considerati\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "HbegZECkHZk7OC/a0Exrbs7GjaW5wR8HfjEOwW74HBkBiiY6E4puk/6I+05j2FSp4XiCZUOYJpMLmiuZvW4LBQ=="
+    "payload": "{\"web\":{\"version\":\"1.10.33\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.33/web-1.10.33.zip\",\"checksum\":\"9e3bbe42edcc5c495229d9566e3e3a67998c6f2b4892d2462e12b4c72712276b\",\"notes\":\"Lettura CV: anni di esperienza contati su tutte le date del CV\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "Y5nUQyOa75tAnUW680JgVi5Fc46MCcnMKKp3thCbBqr9qh++pWKJeoTbFy+Uh68BVYT8bp0zG21Pg4xlMs7jBg=="
   }
 }
