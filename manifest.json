@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.36",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.36/web-1.10.36.zip",
-    "checksum": "e5dc78c6ec16a5250cc93c80f0f11b15365253dace3dd7189599c3ca31007727",
-    "notes": "Cosa cerchi: puoi scegliere più livelli insieme (es. Junior e Intermedio)"
+    "version": "1.10.37",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.37/web-1.10.37.zip",
+    "checksum": "59457873792e8f87bb8a36851b0932650c5f6c3c6352f82c3171e7e0fb9164da",
+    "notes": "Archivia ora le offerte mai aperte (Impostazioni e configurazione guidata), per ripartire da zero"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.36\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.36/web-1.10.36.zip\",\"checksum\":\"e5dc78c6ec16a5250cc93c80f0f11b15365253dace3dd7189599c3ca31007727\",\"notes\":\"Cosa cerchi: puoi scegliere più livelli insieme (es. Junior e Intermedio)\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "VgkthfT3S+x436gQLkwdQyx18R8lJf4czhKeErxxrqHNzMBD9SoXgBpjoxNRa3eGFgPzkQ9Bi9BQazrwZ5hwDg=="
+    "payload": "{\"web\":{\"version\":\"1.10.37\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.37/web-1.10.37.zip\",\"checksum\":\"59457873792e8f87bb8a36851b0932650c5f6c3c6352f82c3171e7e0fb9164da\",\"notes\":\"Archivia ora le offerte mai aperte (Impostazioni e configurazione guidata), per ripartire da zero\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "KJGJ6ZGXfQ2iOt4Hjn0VrNpiGLD59c/PDc8rgLff6CIcXE60QvhHhGCpPIbdk76/gMF5a+khfjlo+vvRyMXXCQ=="
   }
 }
