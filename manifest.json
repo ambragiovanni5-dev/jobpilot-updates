@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.39",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.39/web-1.10.39.zip",
-    "checksum": "deaffa89bab2d8ba2c777fda8e9c7db8aacbb61c7ccb38081fffdb2b0bb1178d",
-    "notes": "Offerte: filtro per città o per paese"
+    "version": "1.10.40",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.40/web-1.10.40.zip",
+    "checksum": "95f314de06095b4430c89cdc1b2f4f89bc84edef15e71e5462783c10ad807b28",
+    "notes": "Filtro città: solo le città in cui cerchi; il paese include anche i comuni vicini"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.39\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.39/web-1.10.39.zip\",\"checksum\":\"deaffa89bab2d8ba2c777fda8e9c7db8aacbb61c7ccb38081fffdb2b0bb1178d\",\"notes\":\"Offerte: filtro per città o per paese\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "ioHuf2CqnqxImeN75PWYryI4N4/QeYU7tKMhzVrzLHg5CIl5FnQdfIwqANWLaVZpcdIPPTWQb140Lc3R4pWLDQ=="
+    "payload": "{\"web\":{\"version\":\"1.10.40\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.40/web-1.10.40.zip\",\"checksum\":\"95f314de06095b4430c89cdc1b2f4f89bc84edef15e71e5462783c10ad807b28\",\"notes\":\"Filtro città: solo le città in cui cerchi; il paese include anche i comuni vicini\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "iRDxXuf/4GIELWaU4JNjgKawdRbhJV16CSnrjLA7SY4hZFPe7B3fTOwNlYUaMQ+nT9opMgEb5Fs/a7lPQrx1BA=="
   }
 }
