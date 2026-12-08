@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.33",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.33/web-1.10.33.zip",
-    "checksum": "9e3bbe42edcc5c495229d9566e3e3a67998c6f2b4892d2462e12b4c72712276b",
-    "notes": "Lettura CV: anni di esperienza contati su tutte le date del CV"
+    "version": "1.10.34",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.34/web-1.10.34.zip",
+    "checksum": "29cf4dc0c776df9d74af498c1f4b606a69c5dbf24c51e4e9b7b667a3d7d3df3b",
+    "notes": "AI: nuovo tentativo automatico quando il server impiega troppo"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.33\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.33/web-1.10.33.zip\",\"checksum\":\"9e3bbe42edcc5c495229d9566e3e3a67998c6f2b4892d2462e12b4c72712276b\",\"notes\":\"Lettura CV: anni di esperienza contati su tutte le date del CV\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "Y5nUQyOa75tAnUW680JgVi5Fc46MCcnMKKp3thCbBqr9qh++pWKJeoTbFy+Uh68BVYT8bp0zG21Pg4xlMs7jBg=="
+    "payload": "{\"web\":{\"version\":\"1.10.34\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.34/web-1.10.34.zip\",\"checksum\":\"29cf4dc0c776df9d74af498c1f4b606a69c5dbf24c51e4e9b7b667a3d7d3df3b\",\"notes\":\"AI: nuovo tentativo automatico quando il server impiega troppo\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "7bosW/t6sU5TINWsLTGsBxGoMH5E7+crM0Vv+CDLk27eOyUnUBkWnAp7OcY2tZWJrxw96L9j8S4UxDTEJRoVCA=="
   }
 }
