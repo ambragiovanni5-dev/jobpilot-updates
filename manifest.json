@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.40",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.40/web-1.10.40.zip",
-    "checksum": "95f314de06095b4430c89cdc1b2f4f89bc84edef15e71e5462783c10ad807b28",
-    "notes": "Filtro città: solo le città in cui cerchi; il paese include anche i comuni vicini"
+    "version": "1.10.41",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.41/web-1.10.41.zip",
+    "checksum": "7fdcd58eebb850c53a1ca9e61db0d0551cad739556f671f84a782f1c2ac05eb2",
+    "notes": "Pannello di controllo per il proprietario; versione e dispositivo all'ultima apertura"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.40\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.40/web-1.10.40.zip\",\"checksum\":\"95f314de06095b4430c89cdc1b2f4f89bc84edef15e71e5462783c10ad807b28\",\"notes\":\"Filtro città: solo le città in cui cerchi; il paese include anche i comuni vicini\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "iRDxXuf/4GIELWaU4JNjgKawdRbhJV16CSnrjLA7SY4hZFPe7B3fTOwNlYUaMQ+nT9opMgEb5Fs/a7lPQrx1BA=="
+    "payload": "{\"web\":{\"version\":\"1.10.41\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.41/web-1.10.41.zip\",\"checksum\":\"7fdcd58eebb850c53a1ca9e61db0d0551cad739556f671f84a782f1c2ac05eb2\",\"notes\":\"Pannello di controllo per il proprietario; versione e dispositivo all'ultima apertura\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "klTc0y+YP/aAhVKhQ99v/c70CCjGOOgBOjMFQq+os1MjQqDXTb4h9pr5ga7LKUtP4HJ8L1rjVnDK0U49XpUzDg=="
   }
 }
