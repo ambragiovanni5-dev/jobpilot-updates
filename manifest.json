@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.37",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.37/web-1.10.37.zip",
-    "checksum": "59457873792e8f87bb8a36851b0932650c5f6c3c6352f82c3171e7e0fb9164da",
-    "notes": "Archivia ora le offerte mai aperte (Impostazioni e configurazione guidata), per ripartire da zero"
+    "version": "1.10.38",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.38/web-1.10.38.zip",
+    "checksum": "783699d6464ba2ed9b2f8d60570d02a1cdb9655eac42e8cd5b65fa334253b2bb",
+    "notes": "Ricerca: meno annunci fuori campo (es. Business/IT Analyst), città valutate a turno"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.37\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.37/web-1.10.37.zip\",\"checksum\":\"59457873792e8f87bb8a36851b0932650c5f6c3c6352f82c3171e7e0fb9164da\",\"notes\":\"Archivia ora le offerte mai aperte (Impostazioni e configurazione guidata), per ripartire da zero\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "KJGJ6ZGXfQ2iOt4Hjn0VrNpiGLD59c/PDc8rgLff6CIcXE60QvhHhGCpPIbdk76/gMF5a+khfjlo+vvRyMXXCQ=="
+    "payload": "{\"web\":{\"version\":\"1.10.38\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.38/web-1.10.38.zip\",\"checksum\":\"783699d6464ba2ed9b2f8d60570d02a1cdb9655eac42e8cd5b65fa334253b2bb\",\"notes\":\"Ricerca: meno annunci fuori campo (es. Business/IT Analyst), città valutate a turno\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "5Efo51xzhnf4GxT5wI49ECTiyNOqqeUEMQzTUlI4+9Q/kf9gRAlGuqJFJ34i9imWIR+Sf4Kzub1/EtQL518fDg=="
   }
 }
