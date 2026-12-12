@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.42",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.42/web-1.10.42.zip",
-    "checksum": "51028a026a0da0ffed7f4816319f0d4d9934054f50f9d9b882ac8e4f75853f04",
-    "notes": "Riprendi la valutazione: finisci di valutare le offerte rimaste senza rifare la ricerca"
+    "version": "1.10.43",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.43/web-1.10.43.zip",
+    "checksum": "b35b905a971757aeb5be4e1ca198fe8ac5e0f332f2e3a2247aca9d505b7a0ef9",
+    "notes": "Nuova grafica: colori e caratteri più puliti, giudizio a colpo d'occhio, menu più semplici, riepilogo di fine ricerca"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.42\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.42/web-1.10.42.zip\",\"checksum\":\"51028a026a0da0ffed7f4816319f0d4d9934054f50f9d9b882ac8e4f75853f04\",\"notes\":\"Riprendi la valutazione: finisci di valutare le offerte rimaste senza rifare la ricerca\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "Uua/0BKTS9Wi8dRE14n72u+Vx92MgzGnYYmL6d+OCOxe7sEoOMrGH3JJFz51VKKE83GCeWE3mxWrPhbC47CuAw=="
+    "payload": "{\"web\":{\"version\":\"1.10.43\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.43/web-1.10.43.zip\",\"checksum\":\"b35b905a971757aeb5be4e1ca198fe8ac5e0f332f2e3a2247aca9d505b7a0ef9\",\"notes\":\"Nuova grafica: colori e caratteri più puliti, giudizio a colpo d'occhio, menu più semplici, riepilogo di fine ricerca\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "lYXfyelcnxq6Mg01fsAEVbo5RFlvHL2ncvczLPmMFZVeNCPLwEbGmyfUzz6j6jpCKi5Wp3y3xT0EsH3rFCS7BA=="
   }
 }
