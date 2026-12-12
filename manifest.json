@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.49",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.49/web-1.10.49.zip",
-    "checksum": "fc504ea71f1a5784cb187c25391c78494e3276b4cd4ba7d0cf2d55ad841cb3df",
-    "notes": "Candidature: stato a tappe (Inviata, Colloquio, Offerta), pulsante Non è andata separato, offerta e annuncio come collegamenti"
+    "version": "1.10.50",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.50/web-1.10.50.zip",
+    "checksum": "ed1374747219107da47556697aea603bc5a1d81847412cea0e7abf75df2c0545",
+    "notes": "Testo completo dell'annuncio formattato: titoli, elenchi puntati, dati in evidenza"
   },
   "android": {
     "build": 10,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: Prep & Track"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.49\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.49/web-1.10.49.zip\",\"checksum\":\"fc504ea71f1a5784cb187c25391c78494e3276b4cd4ba7d0cf2d55ad841cb3df\",\"notes\":\"Candidature: stato a tappe (Inviata, Colloquio, Offerta), pulsante Non è andata separato, offerta e annuncio come collegamenti\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
-    "signature": "PBrJAHQiJJ24EMxy6RH5wcGgIRP0W5Z9Kbh6syIeLOfIihB09X0O99rizF5u5WBYD3c3g2BM7AuNh028aDsKBQ=="
+    "payload": "{\"web\":{\"version\":\"1.10.50\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.50/web-1.10.50.zip\",\"checksum\":\"ed1374747219107da47556697aea603bc5a1d81847412cea0e7abf75df2c0545\",\"notes\":\"Testo completo dell'annuncio formattato: titoli, elenchi puntati, dati in evidenza\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
+    "signature": "RNG3fAK69569caEAXjmHVMM4OdJBMHGh8B4tMmHl3amTb+Onxsj4Zai2QAe8W+kBfnu/QIkdBij+QuCIYHYLDw=="
   }
 }
