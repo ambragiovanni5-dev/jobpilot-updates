@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.53",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.53/web-1.10.53.zip",
-    "checksum": "13b9c2be6439cbb6056f23802b19c6e1bb44a6517f5c448b5971ac75da39fe37",
-    "notes": "Aggiungendo o riattivando una città si aggiornano da sole le parole in lingua locale, compresi i titoli del proprio mestiere (es. comptable, Buchhalter)"
+    "version": "1.10.54",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.54/web-1.10.54.zip",
+    "checksum": "4bd12538deb990ba49159c2a626c74fe99a704d3d9a786136ba3c235064c3f9a",
+    "notes": "Paesi baltici: parole e titoli in lettone, lituano ed estone (es. grāmatvedis, buhalteris, raamatupidaja) per riconoscere gli annunci in lingua locale"
   },
   "android": {
     "build": 10,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: Prep & Track"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.53\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.53/web-1.10.53.zip\",\"checksum\":\"13b9c2be6439cbb6056f23802b19c6e1bb44a6517f5c448b5971ac75da39fe37\",\"notes\":\"Aggiungendo o riattivando una città si aggiornano da sole le parole in lingua locale, compresi i titoli del proprio mestiere (es. comptable, Buchhalter)\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
-    "signature": "WreHSIFnpL8mvRw4qAmaN2TnjnS+D7m/IStdjatnvBEFMnoONCrxhUcZ3tMlyIgli4GrTGzwzBcQGdau0zeAAA=="
+    "payload": "{\"web\":{\"version\":\"1.10.54\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.54/web-1.10.54.zip\",\"checksum\":\"4bd12538deb990ba49159c2a626c74fe99a704d3d9a786136ba3c235064c3f9a\",\"notes\":\"Paesi baltici: parole e titoli in lettone, lituano ed estone (es. grāmatvedis, buhalteris, raamatupidaja) per riconoscere gli annunci in lingua locale\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
+    "signature": "xzRf1zec1GuGbAQbNKZ7N8R3LfRaGnxThj7fcVHXjOUYr1fDUYmgx9kL7DwverTZZZ5sKvQycST3lHCAFlCLDw=="
   }
 }
