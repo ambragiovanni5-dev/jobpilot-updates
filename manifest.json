@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.50",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.50/web-1.10.50.zip",
-    "checksum": "ed1374747219107da47556697aea603bc5a1d81847412cea0e7abf75df2c0545",
-    "notes": "Testo completo dell'annuncio formattato: titoli, elenchi puntati, dati in evidenza"
+    "version": "1.10.51",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.51/web-1.10.51.zip",
+    "checksum": "7f13fa472d4178d0e5d4d34de58bb84b39835ed4a46dbd07d50e818945b98c9b",
+    "notes": "Testo dell'annuncio più pulito: tolti mappa e riquadri di Pracuj, 'contract of employment' non è più un titolo"
   },
   "android": {
     "build": 10,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: Prep & Track"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.50\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.50/web-1.10.50.zip\",\"checksum\":\"ed1374747219107da47556697aea603bc5a1d81847412cea0e7abf75df2c0545\",\"notes\":\"Testo completo dell'annuncio formattato: titoli, elenchi puntati, dati in evidenza\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
-    "signature": "RNG3fAK69569caEAXjmHVMM4OdJBMHGh8B4tMmHl3amTb+Onxsj4Zai2QAe8W+kBfnu/QIkdBij+QuCIYHYLDw=="
+    "payload": "{\"web\":{\"version\":\"1.10.51\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.51/web-1.10.51.zip\",\"checksum\":\"7f13fa472d4178d0e5d4d34de58bb84b39835ed4a46dbd07d50e818945b98c9b\",\"notes\":\"Testo dell'annuncio più pulito: tolti mappa e riquadri di Pracuj, 'contract of employment' non è più un titolo\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
+    "signature": "hrDUTSkRvcX1Yk1pjQ2Zav901jbXao47Xuwe2CeZE/iDExKwmN3mKCcbpBsS+z8J0TC9dv8sRO5JpJvtVnGQAw=="
   }
 }
