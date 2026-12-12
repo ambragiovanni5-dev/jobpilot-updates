@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.52",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.52/web-1.10.52.zip",
-    "checksum": "369f3cbe4edb252b35a3276c8e4002e9f4288ece55ff2a07c9d554a4823c3a82",
-    "notes": "Lussemburgo tra le città (EURES e LinkedIn); aggiungendo una città da Impostazioni l'app riconosce da sola i titoli nella lingua del posto"
+    "version": "1.10.53",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.53/web-1.10.53.zip",
+    "checksum": "13b9c2be6439cbb6056f23802b19c6e1bb44a6517f5c448b5971ac75da39fe37",
+    "notes": "Aggiungendo o riattivando una città si aggiornano da sole le parole in lingua locale, compresi i titoli del proprio mestiere (es. comptable, Buchhalter)"
   },
   "android": {
     "build": 10,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: Prep & Track"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.52\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.52/web-1.10.52.zip\",\"checksum\":\"369f3cbe4edb252b35a3276c8e4002e9f4288ece55ff2a07c9d554a4823c3a82\",\"notes\":\"Lussemburgo tra le città (EURES e LinkedIn); aggiungendo una città da Impostazioni l'app riconosce da sola i titoli nella lingua del posto\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
-    "signature": "xhwgSN58HGHJGrRakZ15aCsiPYP++5j5ykNQ0FUcSFYW9A8qo81EInk5sF2sTrcVv8EZbwH3tEeJF8Jn1aTNAw=="
+    "payload": "{\"web\":{\"version\":\"1.10.53\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.53/web-1.10.53.zip\",\"checksum\":\"13b9c2be6439cbb6056f23802b19c6e1bb44a6517f5c448b5971ac75da39fe37\",\"notes\":\"Aggiungendo o riattivando una città si aggiornano da sole le parole in lingua locale, compresi i titoli del proprio mestiere (es. comptable, Buchhalter)\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
+    "signature": "WreHSIFnpL8mvRw4qAmaN2TnjnS+D7m/IStdjatnvBEFMnoONCrxhUcZ3tMlyIgli4GrTGzwzBcQGdau0zeAAA=="
   }
 }
