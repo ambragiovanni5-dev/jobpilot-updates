@@ -1,25 +1,25 @@
 {
   "web": {
-    "version": "1.10.47",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.47/web-1.10.47.zip",
-    "checksum": "a2a4ce6d12c14c3d10f6d7eddb25c6418e33be2910a519bdf9fc225f6664cc67",
-    "notes": "Pannello: i costi sotto il centesimo ora si vedono (prima risultavano 0,00 $)"
+    "version": "1.10.48",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.48/web-1.10.48.zip",
+    "checksum": "9b90b24f112f8e0e2004a668cdeed146008004f462ec1849b7f328ddcae3af2c",
+    "notes": "Nuovo nome e logo: Prep & Track"
   },
   "android": {
-    "build": 9,
-    "version": "1.4.4",
+    "build": 10,
+    "version": "1.4.5",
     "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk",
-    "checksum": "132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec",
-    "notes": "Nuovo nome e logo: JobWay"
+    "checksum": "f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4",
+    "notes": "Nuovo nome e logo: Prep & Track"
   },
   "windows": {
-    "version": "1.5.2",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe",
-    "checksum": "50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad",
-    "notes": "Nuovo nome e logo: JobWay"
+    "version": "1.5.3",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe",
+    "checksum": "ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48",
+    "notes": "Nuovo nome e logo: Prep & Track"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.47\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.47/web-1.10.47.zip\",\"checksum\":\"a2a4ce6d12c14c3d10f6d7eddb25c6418e33be2910a519bdf9fc225f6664cc67\",\"notes\":\"Pannello: i costi sotto il centesimo ora si vedono (prima risultavano 0,00 $)\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "bRvwxHqQ5lYGW1VeDdPGXuU/NoCKhv+nIWdJtrHdQ7+dGkwbZ79SOYyOme6DUrEVcwHig5NsMC/RhjZTz7fqAQ=="
+    "payload": "{\"web\":{\"version\":\"1.10.48\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.48/web-1.10.48.zip\",\"checksum\":\"9b90b24f112f8e0e2004a668cdeed146008004f462ec1849b7f328ddcae3af2c\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
+    "signature": "5c2c4amJxsoe9PpG+UOa+6ENSLQHOJuRxg1gEuXG+bCs2+DdQWQVeIWbIixp7uP3ILrqudsROxGVbd7hoTtWBw=="
   }
 }
