@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.46",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.46/web-1.10.46.zip",
-    "checksum": "5e33067e44e67b7c882f3ab6722990e9b8a5fcceec1863fdb109c6eef1afc7a1",
-    "notes": "Pannello: costo dell'AI giorno per giorno"
+    "version": "1.10.47",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.47/web-1.10.47.zip",
+    "checksum": "a2a4ce6d12c14c3d10f6d7eddb25c6418e33be2910a519bdf9fc225f6664cc67",
+    "notes": "Pannello: i costi sotto il centesimo ora si vedono (prima risultavano 0,00 $)"
   },
   "android": {
     "build": 9,
@@ -19,7 +19,7 @@
     "notes": "Nuovo nome e logo: JobWay"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.46\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.46/web-1.10.46.zip\",\"checksum\":\"5e33067e44e67b7c882f3ab6722990e9b8a5fcceec1863fdb109c6eef1afc7a1\",\"notes\":\"Pannello: costo dell'AI giorno per giorno\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
-    "signature": "whHTgWeia42cwANHjDZEEq4Y/+HvzNf72XpHosrFcpen2c0sXVwPg8cO0h6NUWV/Jf01Z6VgryWlNES0kyJMAw=="
+    "payload": "{\"web\":{\"version\":\"1.10.47\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.47/web-1.10.47.zip\",\"checksum\":\"a2a4ce6d12c14c3d10f6d7eddb25c6418e33be2910a519bdf9fc225f6664cc67\",\"notes\":\"Pannello: i costi sotto il centesimo ora si vedono (prima risultavano 0,00 $)\"},\"android\":{\"build\":9,\"version\":\"1.4.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"132a792911c79eb0b63e554d2ca5039f0e9999ffd878c942f7459d3ec0686fec\",\"notes\":\"Nuovo nome e logo: JobWay\"},\"windows\":{\"version\":\"1.5.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.2.exe\",\"checksum\":\"50ae650cea6c2dd9ddc4c9e74c4aa0af081fc0cee3c93a1c238f1acdc0f34fad\",\"notes\":\"Nuovo nome e logo: JobWay\"}}",
+    "signature": "bRvwxHqQ5lYGW1VeDdPGXuU/NoCKhv+nIWdJtrHdQ7+dGkwbZ79SOYyOme6DUrEVcwHig5NsMC/RhjZTz7fqAQ=="
   }
 }
