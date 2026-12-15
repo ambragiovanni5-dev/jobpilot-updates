@@ -1,25 +1,25 @@
 {
   "web": {
-    "version": "1.10.54",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.54/web-1.10.54.zip",
-    "checksum": "4bd12538deb990ba49159c2a626c74fe99a704d3d9a786136ba3c235064c3f9a",
-    "notes": "Paesi baltici: parole e titoli in lettone, lituano ed estone (es. grāmatvedis, buhalteris, raamatupidaja) per riconoscere gli annunci in lingua locale"
+    "version": "1.10.55",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.55/web-1.10.55.zip",
+    "checksum": "3727841c7602b0c58079bb0991a3d69e902030db409d6c8277803f701030c6fa",
+    "notes": "Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo"
   },
   "android": {
-    "build": 10,
-    "version": "1.4.5",
+    "build": 11,
+    "version": "1.4.6",
     "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk",
-    "checksum": "f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4",
-    "notes": "Nuovo nome e logo: Prep & Track"
+    "checksum": "af38e5bc118c4dab66989ff24521eac04e1555fb3614908cd58f6549afbfdf30",
+    "notes": "Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo"
   },
   "windows": {
-    "version": "1.5.3",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe",
-    "checksum": "ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48",
-    "notes": "Nuovo nome e logo: Prep & Track"
+    "version": "1.5.4",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.4.exe",
+    "checksum": "80bbb2f36e848423a36259cd9f2704b76c04ae51f0bf2f9b57e069f0a1ade04d",
+    "notes": "Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.54\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.54/web-1.10.54.zip\",\"checksum\":\"4bd12538deb990ba49159c2a626c74fe99a704d3d9a786136ba3c235064c3f9a\",\"notes\":\"Paesi baltici: parole e titoli in lettone, lituano ed estone (es. grāmatvedis, buhalteris, raamatupidaja) per riconoscere gli annunci in lingua locale\"},\"android\":{\"build\":10,\"version\":\"1.4.5\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"f44deac5640cf91d151eac14adb65324148ce27242055b199e07afd37e6f81e4\",\"notes\":\"Nuovo nome e logo: Prep & Track\"},\"windows\":{\"version\":\"1.5.3\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.3.exe\",\"checksum\":\"ff642566533eb1a26e1b0f898235e133a1707b2fc183bae3e3ce2cf0f2ef8d48\",\"notes\":\"Nuovo nome e logo: Prep & Track\"}}",
-    "signature": "xzRf1zec1GuGbAQbNKZ7N8R3LfRaGnxThj7fcVHXjOUYr1fDUYmgx9kL7DwverTZZZ5sKvQycST3lHCAFlCLDw=="
+    "payload": "{\"web\":{\"version\":\"1.10.55\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.55/web-1.10.55.zip\",\"checksum\":\"3727841c7602b0c58079bb0991a3d69e902030db409d6c8277803f701030c6fa\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"android\":{\"build\":11,\"version\":\"1.4.6\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"af38e5bc118c4dab66989ff24521eac04e1555fb3614908cd58f6549afbfdf30\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"windows\":{\"version\":\"1.5.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.4.exe\",\"checksum\":\"80bbb2f36e848423a36259cd9f2704b76c04ae51f0bf2f9b57e069f0a1ade04d\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"}}",
+    "signature": "R2NqPo1qExy61thpX/YaY02YoDyMqq99yF+SGiGwQtBIeuY9MtW8KjgVnLbmdrHvGHZvYSbN/rvgWE6Kcu5SCg=="
   }
 }
