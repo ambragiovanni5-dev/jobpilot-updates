@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.55",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.55/web-1.10.55.zip",
-    "checksum": "3727841c7602b0c58079bb0991a3d69e902030db409d6c8277803f701030c6fa",
-    "notes": "Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo"
+    "version": "1.10.56",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.56/web-1.10.56.zip",
+    "checksum": "530e4336bd076ef5748a646cd6d23760d6655fb78520ba3bcaaa9617cd05dd23",
+    "notes": "Nuova Home con la mappa delle tue città: gli aerei partono da casa tua e durante la ricerca seguono le città una per una. Tocca un paese o una città per vedere le offerte da mandare."
   },
   "android": {
     "build": 11,
@@ -19,7 +19,7 @@
     "notes": "Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.55\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.55/web-1.10.55.zip\",\"checksum\":\"3727841c7602b0c58079bb0991a3d69e902030db409d6c8277803f701030c6fa\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"android\":{\"build\":11,\"version\":\"1.4.6\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"af38e5bc118c4dab66989ff24521eac04e1555fb3614908cd58f6549afbfdf30\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"windows\":{\"version\":\"1.5.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.4.exe\",\"checksum\":\"80bbb2f36e848423a36259cd9f2704b76c04ae51f0bf2f9b57e069f0a1ade04d\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"}}",
-    "signature": "R2NqPo1qExy61thpX/YaY02YoDyMqq99yF+SGiGwQtBIeuY9MtW8KjgVnLbmdrHvGHZvYSbN/rvgWE6Kcu5SCg=="
+    "payload": "{\"web\":{\"version\":\"1.10.56\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.56/web-1.10.56.zip\",\"checksum\":\"530e4336bd076ef5748a646cd6d23760d6655fb78520ba3bcaaa9617cd05dd23\",\"notes\":\"Nuova Home con la mappa delle tue città: gli aerei partono da casa tua e durante la ricerca seguono le città una per una. Tocca un paese o una città per vedere le offerte da mandare.\"},\"android\":{\"build\":11,\"version\":\"1.4.6\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"af38e5bc118c4dab66989ff24521eac04e1555fb3614908cd58f6549afbfdf30\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"windows\":{\"version\":\"1.5.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.4.exe\",\"checksum\":\"80bbb2f36e848423a36259cd9f2704b76c04ae51f0bf2f9b57e069f0a1ade04d\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"}}",
+    "signature": "A2aNGeR+6rnO15MP/M6RlVEmOuC54jiSJd6Q1WbPe2ofY9dXCV9HCKXX4qeWpvbZ+Pr/IcCsehn3DsHR2CFpDQ=="
   }
 }
