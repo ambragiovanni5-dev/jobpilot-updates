@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.10.57",
-    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.57/web-1.10.57.zip",
-    "checksum": "2fdbf96dfd47f720a559bdc36064fb12510782a53cc6acab1288aeb8e4c2fe6f",
-    "notes": "Home più pulita: al posto dell'elenco dei solleciti c'è solo un numero, che apre le candidature da sollecitare."
+    "version": "1.10.58",
+    "url": "https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.58/web-1.10.58.zip",
+    "checksum": "a5ac3c6022c94bcb9ec8e758e8a6af2d8b6d52db65a78c081d14a86975703609",
+    "notes": "Nel Profilo ora c'è il tuo CV in PDF: caricalo, aprilo, sostituiscilo e, se vuoi, aggiorna il profilo da lì. Si sincronizza tra PC e telefono."
   },
   "android": {
     "build": 11,
@@ -19,7 +19,7 @@
     "notes": "Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo"
   },
   "signed": {
-    "payload": "{\"web\":{\"version\":\"1.10.57\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.57/web-1.10.57.zip\",\"checksum\":\"2fdbf96dfd47f720a559bdc36064fb12510782a53cc6acab1288aeb8e4c2fe6f\",\"notes\":\"Home più pulita: al posto dell'elenco dei solleciti c'è solo un numero, che apre le candidature da sollecitare.\"},\"android\":{\"build\":11,\"version\":\"1.4.6\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"af38e5bc118c4dab66989ff24521eac04e1555fb3614908cd58f6549afbfdf30\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"windows\":{\"version\":\"1.5.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.4.exe\",\"checksum\":\"80bbb2f36e848423a36259cd9f2704b76c04ae51f0bf2f9b57e069f0a1ade04d\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"}}",
-    "signature": "csvc+0Gcsbl2suO8S7Ts2WRr/iffa2XuUom9rdKMYq6CvA93dhmGv0vhpmkFWPOFgSEOOd6bsMIE3jq4qN0rCQ=="
+    "payload": "{\"web\":{\"version\":\"1.10.58\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.10.58/web-1.10.58.zip\",\"checksum\":\"a5ac3c6022c94bcb9ec8e758e8a6af2d8b6d52db65a78c081d14a86975703609\",\"notes\":\"Nel Profilo ora c'è il tuo CV in PDF: caricalo, aprilo, sostituiscilo e, se vuoi, aggiorna il profilo da lì. Si sincronizza tra PC e telefono.\"},\"android\":{\"build\":11,\"version\":\"1.4.6\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot.apk\",\"checksum\":\"af38e5bc118c4dab66989ff24521eac04e1555fb3614908cd58f6549afbfdf30\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"},\"windows\":{\"version\":\"1.5.4\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/app-1.5.1/JobPilot-Setup-1.5.4.exe\",\"checksum\":\"80bbb2f36e848423a36259cd9f2704b76c04ae51f0bf2f9b57e069f0a1ade04d\",\"notes\":\"Telefono: testi che non si spezzano più (carattere di sistema grande limitato al 115%), schede di colloqui, candidature e offerte riorganizzate per lo schermo piccolo\"}}",
+    "signature": "sehD0ltXJl3vwIDdboGRijfI0GCww4JE+wY8XPVNBq3UncU/7AnbjMWi5BkJM2Kw4RBSs8wBQ5FU9egb3HnoCA=="
   }
 }
