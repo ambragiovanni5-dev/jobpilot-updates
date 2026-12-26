@@ -1,0 +1,6 @@
+{
+  "signed": {
+    "payload": "{\"channel\":\"protected-v2\",\"requires\":{\"windows\":\"1.6.0\",\"android\":12},\"windows\":{\"version\":\"1.6.0\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/native-1.6.0/PrepTrack-Windows-1.6.0.exe\",\"checksum\":\"440ed905b003e089f5555a6f7d6e8d904a579c43a147785f2a1fb974c74076ee\"},\"android\":{\"build\":13,\"version\":\"1.5.1\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/android-1.5.1/PrepTrack-Android-1.5.1.apk\",\"checksum\":\"58c434330795c6cfcfa20990b9002414895fd7928f55c64ee5a8f80ec34cc436\"},\"web\":{\"version\":\"1.11.2\",\"url\":\"https://github.com/ambragiovanni5-dev/jobpilot-updates/releases/download/web-1.11.2/web-1.11.2.zip\",\"checksum\":\"8a49ca85aaea8a57a950089758cc8a96e1fffe61418b6c042dc674bfa7b6a2a5\",\"notes\":\"Controllo automatico degli aggiornamenti firmati per PC e Android. I dispositivi con la protezione locale ricevono il nuovo canale. Le versioni precedenti conservano la propria interfaccia.\"}}",
+    "signature": "o5g8ntZewLroVRIiDclHTexcaFXTNcDtXyHwcDv/BOIBEtBT3CQViF3+gnF4u8Q8IBINEHG4GrRhC8+TBvYHAw=="
+  }
+}
